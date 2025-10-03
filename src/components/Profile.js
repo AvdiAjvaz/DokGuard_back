@@ -1,696 +1,3 @@
-// // // import React from "react";
-// // // import {
-// // //   MDBCol,
-// // //   MDBContainer,
-// // //   MDBRow,
-// // //   MDBCard,
-// // //   MDBCardText,
-// // //   MDBCardBody,
-// // //   MDBCardImage,
-// // //   MDBBtn,
-// // //   MDBTypography,
-// // // } from "mdb-react-ui-kit";
-
-// // // export default function EditButton() {
-// // //   return (
-// // //     // <div className="gradient-custom-2" style={{ backgroundColor: "black" }}>
-// // //     <MDBContainer className="py-5 h-100">
-// // //       <MDBRow className="justify-content-center align-items-center h-100">
-// // //         <MDBCol lg="9" xl="7">
-// // //           <MDBCard>
-// // //             <div
-// // //               className="rounded-top text-white d-flex flex-row"
-// // //               style={{ backgroundColor: "#000", height: "200px" }}
-// // //             >
-// // //               <div
-// // //                 className="ms-4 mt-5 d-flex flex-column"
-// // //                 style={{ width: "150px" }}
-// // //               >
-// // //                 <MDBCardImage
-// // //                   src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-profiles/avatar-1.webp"
-// // //                   alt="Generic placeholder image"
-// // //                   className="mt-4 mb-2 img-thumbnail"
-// // //                   fluid
-// // //                   style={{ width: "150px", zIndex: "1" }}
-// // //                 />
-// // //                 <MDBBtn
-// // //                   outline
-// // //                   color="dark"
-// // //                   style={{ height: "36px", overflow: "visible" }}
-// // //                 >
-// // //                   Edit profile
-// // //                 </MDBBtn>
-// // //               </div>
-// // //               <div
-// // //                 className="ms-3"
-// // //                 style={{ marginTop: "130px", marginLeft: "10%" }}
-// // //               >
-// // //                 <MDBTypography tag="h5">Andy Horwitz</MDBTypography>
-// // //                 <MDBCardText>New York</MDBCardText>
-// // //               </div>
-// // //             </div>
-// // //             <div
-// // //               className="p-4 text-black"
-// // //               style={{ backgroundColor: "#f8f9fa" }}
-// // //             >
-// // //               <div className="d-flex justify-content-end text-center py-1">
-// // //                 <div>
-// // //                   <MDBCardText className="mb-1 h5">253</MDBCardText>
-// // //                   <MDBCardText className="small text-muted mb-0">
-// // //                     Photos
-// // //                   </MDBCardText>
-// // //                 </div>
-// // //                 <div className="px-3">
-// // //                   <MDBCardText className="mb-1 h5">1026</MDBCardText>
-// // //                   <MDBCardText className="small text-muted mb-0">
-// // //                     Followers
-// // //                   </MDBCardText>
-// // //                 </div>
-// // //                 <div>
-// // //                   <MDBCardText className="mb-1 h5">478</MDBCardText>
-// // //                   <MDBCardText className="small text-muted mb-0">
-// // //                     Following
-// // //                   </MDBCardText>
-// // //                 </div>
-// // //               </div>
-// // //             </div>
-// // //             <MDBCardBody className="text-black p-4">
-// // //               <div className="mb-5">
-// // //                 <p className="lead fw-normal mb-1">About</p>
-// // //                 <div className="p-4" style={{ backgroundColor: "#f8f9fa" }}>
-// // //                   <MDBCardText className="font-italic mb-1">
-// // //                     Web Developer
-// // //                   </MDBCardText>
-// // //                   <MDBCardText className="font-italic mb-1">
-// // //                     Lives in New York
-// // //                   </MDBCardText>
-// // //                   <MDBCardText className="font-italic mb-0">
-// // //                     Photographer
-// // //                   </MDBCardText>
-// // //                 </div>
-// // //               </div>
-// // //               <div className="d-flex justify-content-between align-items-center mb-4">
-// // //                 <MDBCardText className="lead fw-normal mb-0">
-// // //                   Recent photos
-// // //                 </MDBCardText>
-// // //                 <MDBCardText className="mb-0">
-// // //                   <a href="#!" className="text-muted">
-// // //                     Show all
-// // //                   </a>
-// // //                 </MDBCardText>
-// // //               </div>
-// // //               <MDBRow>
-// // //                 <MDBCol className="mb-2">
-// // //                   <MDBCardImage
-// // //                     src="https://mdbcdn.b-cdn.net/img/Photos/Lightbox/Original/img%20(112).webp"
-// // //                     alt="image 1"
-// // //                     className="w-100 rounded-3"
-// // //                   />
-// // //                 </MDBCol>
-// // //                 <MDBCol className="mb-2">
-// // //                   <MDBCardImage
-// // //                     src="https://mdbcdn.b-cdn.net/img/Photos/Lightbox/Original/img%20(107).webp"
-// // //                     alt="image 1"
-// // //                     className="w-100 rounded-3"
-// // //                   />
-// // //                 </MDBCol>
-// // //               </MDBRow>
-// // //               <MDBRow className="g-2">
-// // //                 <MDBCol className="mb-2">
-// // //                   <MDBCardImage
-// // //                     src="https://mdbcdn.b-cdn.net/img/Photos/Lightbox/Original/img%20(108).webp"
-// // //                     alt="image 1"
-// // //                     className="w-100 rounded-3"
-// // //                   />
-// // //                 </MDBCol>
-// // //                 <MDBCol className="mb-2">
-// // //                   <MDBCardImage
-// // //                     src="https://mdbcdn.b-cdn.net/img/Photos/Lightbox/Original/img%20(114).webp"
-// // //                     alt="image 1"
-// // //                     className="w-100 rounded-3"
-// // //                   />
-// // //                 </MDBCol>
-// // //               </MDBRow>
-// // //             </MDBCardBody>
-// // //           </MDBCard>
-// // //         </MDBCol>
-// // //       </MDBRow>
-// // //     </MDBContainer>
-// // //     // </div>
-// // //   );
-// // // }
-// // import React, { useState, useEffect } from "react";
-// // import {
-// //   MDBCol,
-// //   MDBContainer,
-// //   MDBRow,
-// //   MDBCard,
-// //   MDBCardText,
-// //   MDBCardBody,
-// //   MDBCardImage,
-// //   MDBBtn,
-// //   MDBTypography,
-// //   MDBInput,
-// //   MDBIcon,
-// // } from "mdb-react-ui-kit";
-// // import axios from "axios";
-
-// // export default function EditButton() {
-// //   const [user, setUser] = useState({
-// //     Emri: "",
-// //     Mbiemri: "",
-// //     NrPersonal: "",
-// //     Email: "",
-// //     NrTel: "",
-// //     Vendbanimi: "",
-// //     PasswordHash: "",
-// //     reset_token: "",
-// //     profile_image: "",
-// //   });
-
-// //   const [editFields, setEditFields] = useState({
-// //     Emri: false,
-// //     Mbiemri: false,
-// //     NrPersonal: false,
-// //     Email: false,
-// //     NrTel: false,
-// //     Vendbanimi: false,
-// //     PasswordHash: false,
-// //   });
-
-// //   // Fetch user data on component load
-// //   useEffect(() => {
-// //     axios
-// //       .get("http://127.0.0.1:5000/user/1")
-// //       .then((response) => {
-// //         setUser(response.data);
-// //       })
-// //       .catch((error) => console.error("Error fetching user data:", error));
-// //   }, []);
-
-// //   // Handle input changes
-// //   const handleChange = (e) => {
-// //     const { name, value } = e.target;
-// //     setUser({ ...user, [name]: value });
-// //   };
-
-// //   // Toggle edit mode for a specific field
-// //   const toggleEditField = (fieldName) => {
-// //     setEditFields({ ...editFields, [fieldName]: !editFields[fieldName] });
-// //   };
-
-// //   // Handle saving the updated user details
-// //   const handleSave = () => {
-// //     axios
-// //       .put("http://127.0.0.1:5000/user/1", user)
-// //       .then((response) => {
-// //         console.log("User updated successfully:", response);
-// //         setEditFields({
-// //           Emri: false,
-// //           Mbiemri: false,
-// //           NrPersonal: false,
-// //           Email: false,
-// //           NrTel: false,
-// //           Vendbanimi: false,
-// //           PasswordHash: false,
-// //         });
-// //       })
-// //       .catch((error) => console.error("Error updating user:", error));
-// //   };
-
-// //   // Default profile picture if the user doesn't have one
-// //   const defaultProfilePicture =
-// //     "https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-profiles/avatar-1.webp";
-// //   const profilePicture = user.profile_image
-// //     ? `data:image/jpeg;base64,${user.profile_image}`
-// //     : defaultProfilePicture;
-
-// //   return (
-// //     <MDBContainer className="py-5 h-100">
-// //       <MDBRow className="justify-content-center align-items-center h-100">
-// //         <MDBCol lg="9" xl="7">
-// //           <MDBCard>
-// //             <div
-// //               className="rounded-top text-white d-flex flex-row"
-// //               style={{ backgroundColor: "#000", height: "200px" }}
-// //             >
-// //               <div
-// //                 className="ms-4 mt-5 d-flex flex-column"
-// //                 style={{ width: "150px" }}
-// //               >
-// //                 <MDBCardImage
-// //                   src={profilePicture}
-// //                   alt="User profile"
-// //                   className="mt-4 mb-2 img-thumbnail"
-// //                   fluid
-// //                   style={{ width: "150px", zIndex: "1" }}
-// //                 />
-// //               </div>
-// //               <div className="ms-3" style={{ marginTop: "130px" }}>
-// //                 <MDBTypography tag="h5">
-// //                   {user.Emri} {user.Mbiemri}
-// //                 </MDBTypography>
-// //                 <MDBCardText>{user.Vendbanimi}</MDBCardText>
-// //               </div>
-// //             </div>
-// //             <MDBCardBody className="text-black p-4">
-// //               <div className="mb-5">
-// //                 <p className="lead fw-normal mb-1"></p>
-// //                 <br></br>
-// //                 <div className="p-4" style={{ backgroundColor: "#f8f9fa" }}>
-// //                   <center className="lead fw-normal mb-1">Te dhenat:</center>
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.Emri ? (
-// //                       <MDBInput
-// //                         label="Emri"
-// //                         name="Emri"
-// //                         value={user.Emri}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Emri: {user.Emri}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("Emri")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.Mbiemri ? (
-// //                       <MDBInput
-// //                         label="Mbiemri"
-// //                         name="Mbiemri"
-// //                         value={user.Mbiemri}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Mbiemri: {user.Mbiemri}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("Mbiemri")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.NrPersonal ? (
-// //                       <MDBInput
-// //                         label="Nr Personal"
-// //                         name="NrPersonal"
-// //                         value={user.NrPersonal}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Nr Personal: {user.NrPersonal}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("NrPersonal")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.Email ? (
-// //                       <MDBInput
-// //                         label="Email"
-// //                         name="Email"
-// //                         value={user.Email}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Email: {user.Email}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("Email")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.NrTel ? (
-// //                       <MDBInput
-// //                         label="Nr Tel"
-// //                         name="NrTel"
-// //                         value={user.NrTel}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Nr Tel: {user.NrTel}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("NrTel")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.Vendbanimi ? (
-// //                       <MDBInput
-// //                         label="Vendbanimi"
-// //                         name="Vendbanimi"
-// //                         value={user.Vendbanimi}
-// //                         onChange={handleChange}
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Vendbanimi: {user.Vendbanimi}
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("Vendbanimi")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="d-flex justify-content-between">
-// //                     {editFields.PasswordHash ? (
-// //                       <MDBInput
-// //                         label="Password"
-// //                         name="PasswordHash"
-// //                         value={user.PasswordHash}
-// //                         onChange={handleChange}
-// //                         type="password"
-// //                         className="mb-2"
-// //                       />
-// //                     ) : (
-// //                       <MDBCardText className="font-italic mb-1">
-// //                         Password: ******
-// //                       </MDBCardText>
-// //                     )}
-// //                     <MDBIcon
-// //                       fas
-// //                       icon="pencil-alt"
-// //                       onClick={() => toggleEditField("PasswordHash")}
-// //                       style={{ cursor: "pointer" }}
-// //                     />
-// //                   </div>
-
-// //                   <div className="text-center">
-// //                     <MDBBtn
-// //                       className="scale-button" // Add class for scaling effect
-// //                       onClick={handleSave}
-// //                     >
-// //                       Ruaj Nryshimet
-// //                     </MDBBtn>
-// //                   </div>
-// //                 </div>
-// //               </div>
-// //             </MDBCardBody>
-// //           </MDBCard>
-// //         </MDBCol>
-// //       </MDBRow>
-// //       <style>
-// //         {`
-// //       .scale-button {
-// //         transition: transform 0.2s; /* Smooth transition */
-// //       }
-
-// //       .scale-button:active {
-// //         transform: scale(1.1); /* Scale up when clicked */
-// //       }
-// //     `}
-// //       </style>
-// //     </MDBContainer>
-// //   );
-// // }
-// import React, { useState, useEffect, useRef } from "react";
-// import backgroundImage from "../upload/DokGuard2.png";
-// import Button from "react-bootstrap/Button";
-// import {
-//   MDBCol,
-//   MDBContainer,
-//   MDBRow,
-//   MDBCard,
-//   MDBCardText,
-//   MDBCardBody,
-//   MDBCardImage,
-//   MDBBtn,
-//   MDBTypography,
-//   MDBInput,
-//   MDBIcon,
-// } from "mdb-react-ui-kit";
-// import axios from "axios";
-// import cookies from "js-cookie";
-
-// export default function EditButton() {
-//   const userId = cookies.get("user_id");
-//   const [user, setUser] = useState({
-//     Emri: "",
-//     Mbiemri: "",
-//     NrPersonal: "",
-//     Email: "",
-//     NrTel: "",
-//     Vendbanimi: "",
-//     reset_token: "",
-//     profilePicture: "",
-//   });
-
-//   const [editFields, setEditFields] = useState({
-//     Emri: false,
-//     Mbiemri: false,
-//     NrPersonal: false,
-//     Email: false,
-//     NrTel: false,
-//     Vendbanimi: false,
-//   });
-
-//   const fileInputRef = useRef(null);
-
-//   // Kontrollo të dhënat e përdoruesit pas marrjes
-//   useEffect(() => {
-//     axios
-//       .get(`http://127.0.0.1:5000/user/${userId}`)
-//       .then((response) => {
-//         console.log("User data:", response.data);
-//         setUser(response.data);
-//       })
-//       .catch((error) => {
-//         console.error("Error fetching user data:", error);
-//         alert("Ndodhi një gabim gjatë marrjes së të dhënave të përdoruesit.");
-//       });
-//   }, []);
-
-//   const handleChange = (e) => {
-//     const { name, value } = e.target;
-//     setUser({ ...user, [name]: value });
-//   };
-
-//   const handleFileChange = (e) => {
-//     const file = e.target.files[0];
-//     if (file) {
-//       const reader = new FileReader();
-//       reader.onloadend = () => {
-//         setUser((prevUser) => ({
-//           ...prevUser,
-//           profilePicture: reader.result.split(",")[1], // Merrni vetëm string-un base64
-//         }));
-//       };
-//       reader.readAsDataURL(file);
-//     }
-//   };
-
-//   const toggleEditField = (fieldName) => {
-//     setEditFields({ ...editFields, [fieldName]: !editFields[fieldName] });
-//   };
-
-//   const handleSave = () => {
-//     // Validation check for required fields
-//     if (!user.Emri || !user.NrPersonal || !user.Email) {
-//       alert("Të gjitha fushat janë të domosdoshme.");
-//       return;
-//     }
-
-//     // Check if file input has a valid file
-//     const file = fileInputRef.current?.files[0];
-
-//     const formData = new FormData();
-//     formData.append("Emri", user.Emri);
-//     formData.append("Mbiemri", user.Mbiemri);
-//     formData.append("NrPersonal", user.NrPersonal);
-//     formData.append("Email", user.Email);
-//     formData.append("NrTel", user.NrTel);
-//     formData.append("Vendbanimi", user.Vendbanimi);
-
-//     // Append the profile image if a new one is selected
-//     if (file) {
-//       formData.append("profile_image", file);
-//     }
-
-//     // Make PUT request to update user
-//     axios
-//       .put(`http://127.0.0.1:5000/user/${userId}`, formData, {
-//         headers: {
-//           "Content-Type": "multipart/form-data",
-//         },
-//       })
-//       .then((response) => {
-//         console.log("User updated successfully:", response.data);
-//         setUser((prevUser) => ({
-//           ...prevUser,
-//           ...response.data,
-//           profilePicture:
-//             response.data.profilePicture || prevUser.profilePicture,
-//         }));
-//         // Reset edit fields
-//         setEditFields({
-//           Emri: false,
-//           Mbiemri: false,
-//           NrPersonal: false,
-//           Email: false,
-//           NrTel: false,
-//           Vendbanimi: false,
-//         });
-//       })
-//       .catch((error) => {
-//         console.error("Error updating user:", error);
-//         alert(
-//           "Ndodhi një gabim gjatë përditësimit të përdoruesit. Provoni përsëri."
-//         );
-//       });
-//   };
-
-//   const defaultProfilePicture =
-//     "https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-profiles/avatar-1.webp";
-//   const profilePicture = user.profilePicture
-//     ? `data:image/jpeg;base64,${user.profilePicture}`
-//     : defaultProfilePicture;
-
-//   return (
-//     <MDBContainer className="py-5 h-100">
-//       <MDBRow className="justify-content-center align-items-center h-100">
-//         <MDBCol lg="9" xl="7">
-//           <MDBCard>
-//             <div
-//               className="rounded-top text-white d-flex flex-row"
-//               style={{
-//                 backgroundImage: `url(https://th.bing.com/th/id/OIP.WJvR44SvrD3YrEm0tTQipQHaE8?rs=1&pid=ImgDetMain)`,
-//                 backgroundSize: "cover",
-//                 height: "200px",
-//               }}
-//             >
-//               <div
-//                 className="ms-4 mt-5 d-flex flex-column"
-//                 style={{ width: "150px", position: "relative" }}
-//               >
-//                 <MDBCardImage
-//                   src={profilePicture}
-//                   alt="User profile"
-//                   className="mt-4 mb-2 img-thumbnail"
-//                   fluid
-//                   style={{ width: "150px", zIndex: "1" }}
-//                 />
-//                 <input
-//                   type="file"
-//                   ref={fileInputRef}
-//                   style={{ display: "none" }}
-//                   onChange={handleFileChange}
-//                   accept="image/*"
-//                 />
-//                 <MDBBtn
-//                   className="scale-button"
-//                   onClick={() => fileInputRef.current.click()}
-//                   style={{
-//                     position: "absolute",
-//                     bottom: "-10px",
-//                     left: "10px",
-//                     width: "40px",
-//                     height: "40px",
-//                     borderRadius: "50%",
-//                     padding: 0,
-//                     backgroundColor: "rgba(255, 255, 255, 0.7)",
-//                     border: "2px solid #000",
-//                     zIndex: "2",
-//                   }}
-//                 >
-//                   <MDBIcon fas icon="camera" style={{ fontSize: "20px" }} />
-//                 </MDBBtn>
-//               </div>
-//               <div className="ms-3" style={{ marginTop: "130px" }}>
-//                 <MDBTypography tag="h5">
-//                   {user.Emri} {user.Mbiemri}
-//                 </MDBTypography>
-//                 <MDBCardText>{user.Vendbanimi}</MDBCardText>
-//               </div>
-//             </div>
-//             <MDBCardBody className="text-black p-4">
-//               <div className="mb-5">
-//                 <p className="lead fw-normal mb-1"></p>
-//                 <br />
-//                 <div className="p-4" style={{ backgroundColor: "#f8f9fa" }}>
-//                   <center className="lead fw-normal mb-1">Të dhënat:</center>
-
-//                   {Object.keys(editFields).map((field) => (
-//                     <div className="d-flex justify-content-between" key={field}>
-//                       {editFields[field] ? (
-//                         <MDBInput
-//                           label={field}
-//                           name={field}
-//                           value={user[field]}
-//                           onChange={handleChange}
-//                           className="mb-2"
-//                         />
-//                       ) : (
-//                         <MDBCardText className="font-italic mb-1">
-//                           {field}: {user[field]}
-//                         </MDBCardText>
-//                       )}
-//                       <MDBIcon
-//                         fas
-//                         icon="pencil-alt"
-//                         onClick={() => toggleEditField(field)}
-//                         style={{ cursor: "pointer" }}
-//                       />
-//                     </div>
-//                   ))}
-
-//                   <div className="text-center">
-//                     <MDBBtn className="scale-button" onClick={handleSave}>
-//                       Ruaj Ndryshimet
-//                     </MDBBtn>
-//                     {/* <Button variant="primary" onClick={handleSave}>
-//                       Ruaj Ndryshimet
-//                     </Button> */}
-//                   </div>
-//                 </div>
-//               </div>
-//             </MDBCardBody>
-//           </MDBCard>
-//         </MDBCol>
-//       </MDBRow>
-
-//       <style></style>
-//     </MDBContainer>
-//   );
-// }
 import React, { useState, useEffect, useRef } from "react";
 import {
   MDBCol,
@@ -752,6 +59,7 @@ export default function ProfilePage() {
           alertClasses[type] || "alert-primary"
         } alert-dismissible fade show`}
         role="alert"
+        style={{ animation: "fadeIn 0.5s" }}
       >
         {message}
         <button
@@ -998,13 +306,25 @@ export default function ProfilePage() {
     : defaultProfilePicture;
 
   return (
-    <MDBContainer className="py-5">
-      <MDBRow className="justify-content-center">
-        <MDBCol lg="8">
-          <MDBCard className="shadow">
+    <MDBContainer className="py-5" style={{ maxWidth: "1000px", width: "100%", paddingLeft: "0", paddingRight: "0" }}>
+      <MDBRow className="justify-content-center" style={{ width: "100%", margin: "0" }}>
+        <MDBCol lg="12">
+          <MDBCard
+            className="shadow"
+            style={{
+              width: "100%",
+              maxWidth: "100%",
+              minHeight: "700px",
+              margin: "0 auto",
+              borderRadius: "18px",
+              boxShadow: "0 8px 32px rgba(0,0,0,0.12)",
+              background: "#fff",
+              padding: "0",
+            }}
+          >
             <div
               className="rounded-top bg-primary bg-gradient"
-              style={{ height: "150px" }}
+              style={{ height: "170px" }}
             >
               <div className="d-flex align-items-end h-100 p-3">
                 <MDBCardImage
@@ -1015,6 +335,8 @@ export default function ProfilePage() {
                     width: "120px",
                     height: "120px",
                     objectFit: "cover",
+                    border: "4px solid #0d6efd",
+                    boxShadow: "0 4px 16px rgba(0,0,0,0.15)",
                   }}
                 />
                 <input
@@ -1029,6 +351,10 @@ export default function ProfilePage() {
                   color="light"
                   className="ms-n3 mt-5"
                   onClick={() => fileInputRef.current.click()}
+                  style={{
+                    boxShadow: "0 2px 8px rgba(0,0,0,0.12)",
+                    border: "2px solid #0d6efd",
+                  }}
                 >
                   <MDBIcon fas icon="camera" />
                 </MDBBtn>
@@ -1049,39 +375,179 @@ export default function ProfilePage() {
                   onDismiss={() => setRegistrationStatus(null)}
                 />
               )}
+              {registrationStatus?.type === "info" && (
+                <div className="text-center my-3">
+                  <div className="spinner-border text-primary" role="status"></div>
+                  <span className="ms-2">{registrationStatus.message}</span>
+                </div>
+              )}
 
-              <div className="mb-4">
-                <h5 className="mb-3">Të dhënat personale</h5>
-                {Object.keys(editFields).map((field) => (
-                  <div key={field} className="mb-3 d-flex align-items-center">
-                    <div className="flex-grow-1">
-                      {editFields[field] ? (
+              {/* Butoni Ruaj Ndryshimet lart, pas të dhënave personale */}
+              <div className="card-section mb-4">
+                <h5 className="mb-4 fw-bold">Të dhënat personale</h5>
+                <div className="profile-grid profile-grid-single">
+                  {/* Emri & Mbiemri inline */}
+                  <div className="profile-item" style={{ flexDirection: "row", gap: "24px" }}>
+                    <MDBIcon fas icon="user" size="2x" className="text-secondary mb-2" />
+                    <div style={{ flex: 1 }}>
+                      <span className="profile-label">Emri & Mbiemri</span>
+                      <div style={{ display: "flex", gap: "12px" }}>
+                        {editFields.Emri ? (
+                          <MDBInput
+                            label="Emri"
+                            name="Emri"
+                            value={user.Emri || ""}
+                            onChange={handleChange}
+                            className="mb-0"
+                            size="sm"
+                            style={{ maxWidth: 120 }}
+                          />
+                        ) : (
+                          <span className="profile-value">{user.Emri || <span className="text-muted">Pa emër</span>}</span>
+                        )}
+                        {editFields.Mbiemri ? (
+                          <MDBInput
+                            label="Mbiemri"
+                            name="Mbiemri"
+                            value={user.Mbiemri || ""}
+                            onChange={handleChange}
+                            className="mb-0"
+                            size="sm"
+                            style={{ maxWidth: 120 }}
+                          />
+                        ) : (
+                          <span className="profile-value">{user.Mbiemri || <span className="text-muted">Pa mbiemër</span>}</span>
+                        )}
+                      </div>
+                    </div>
+                    <MDBIcon
+                      fas
+                      icon={editFields.Emri || editFields.Mbiemri ? "times" : "pen"}
+                      className="ms-2 text-primary icon-edit"
+                      style={{ cursor: "pointer" }}
+                      onClick={() => {
+                        toggleEditField("Emri");
+                        toggleEditField("Mbiemri");
+                      }}
+                      aria-label={editFields.Emri || editFields.Mbiemri ? "Anulo" : "Ndrysho"}
+                    />
+                  </div>
+                  {/* Nr Personal */}
+                  <div className="profile-item">
+                    <MDBIcon fas icon="id-card" size="2x" className="text-secondary mb-2" />
+                    <div>
+                      <span className="profile-label">Nr Personal</span>
+                      {editFields.NrPersonal ? (
                         <MDBInput
-                          label={field}
-                          name={field}
-                          value={user[field] || ""}
+                          label="Nr Personal"
+                          name="NrPersonal"
+                          value={user.NrPersonal || ""}
                           onChange={handleChange}
                           className="mb-0"
+                          size="sm"
                         />
                       ) : (
-                        <div>
-                          <small className="text-muted">{field}</small>
-                          <p className="mb-0">{user[field] || "-"}</p>
-                        </div>
+                        <span className="profile-value">{user.NrPersonal || <span className="text-muted">Pa nr. personal</span>}</span>
                       )}
                     </div>
                     <MDBIcon
                       fas
-                      icon={editFields[field] ? "times" : "pen"}
-                      className="ms-2 text-primary"
+                      icon={editFields.NrPersonal ? "times" : "pen"}
+                      className="ms-2 text-primary icon-edit"
                       style={{ cursor: "pointer" }}
-                      onClick={() => toggleEditField(field)}
+                      onClick={() => toggleEditField("NrPersonal")}
+                      aria-label={editFields.NrPersonal ? "Anulo" : "Ndrysho"}
                     />
                   </div>
-                ))}
+                  {/* Email & Nr Tel inline */}
+                  <div className="profile-item" style={{ flexDirection: "row", gap: "24px" }}>
+                    <MDBIcon fas icon="envelope" size="2x" className="text-secondary mb-2" />
+                    <div style={{ flex: 1 }}>
+                      <span className="profile-label">Email & Nr Tel</span>
+                      <div style={{ display: "flex", gap: "12px" }}>
+                        {editFields.Email ? (
+                          <MDBInput
+                            label="Email"
+                            name="Email"
+                            value={user.Email || ""}
+                            onChange={handleChange}
+                            className="mb-0"
+                            size="sm"
+                            style={{ maxWidth: 180 }}
+                          />
+                        ) : (
+                          <span className="profile-value">{user.Email || <span className="text-muted">Pa email</span>}</span>
+                        )}
+                        {editFields.NrTel ? (
+                          <MDBInput
+                            label="Nr Tel"
+                            name="NrTel"
+                            value={user.NrTel || ""}
+                            onChange={handleChange}
+                            className="mb-0"
+                            size="sm"
+                            style={{ maxWidth: 100 }}
+                          />
+                        ) : (
+                          <span className="profile-value">{user.NrTel || <span className="text-muted">Pa nr. telefoni</span>}</span>
+                        )}
+                      </div>
+                    </div>
+                    <MDBIcon
+                      fas
+                      icon={editFields.Email || editFields.NrTel ? "times" : "pen"}
+                      className="ms-2 text-primary icon-edit"
+                      style={{ cursor: "pointer" }}
+                      onClick={() => {
+                        toggleEditField("Email");
+                        toggleEditField("NrTel");
+                      }}
+                      aria-label={editFields.Email || editFields.NrTel ? "Anulo" : "Ndrysho"}
+                    />
+                  </div>
+                  {/* Vendbanimi */}
+                  <div className="profile-item">
+                    <MDBIcon fas icon="map-marker-alt" size="2x" className="text-secondary mb-2" />
+                    <div>
+                      <span className="profile-label">Vendbanimi</span>
+                      {editFields.Vendbanimi ? (
+                        <MDBInput
+                          label="Vendbanimi"
+                          name="Vendbanimi"
+                          value={user.Vendbanimi || ""}
+                          onChange={handleChange}
+                          className="mb-0"
+                          size="sm"
+                        />
+                      ) : (
+                        <span className="profile-value">{user.Vendbanimi || <span className="text-muted">Pa vendbanim</span>}</span>
+                      )}
+                    </div>
+                    <MDBIcon
+                      fas
+                      icon={editFields.Vendbanimi ? "times" : "pen"}
+                      className="ms-2 text-primary icon-edit"
+                      style={{ cursor: "pointer" }}
+                      onClick={() => toggleEditField("Vendbanimi")}
+                      aria-label={editFields.Vendbanimi ? "Anulo" : "Ndrysho"}
+                    />
+                  </div>
+                </div>
+                <div className="text-end mt-4">
+                  <MDBBtn
+                    color="primary"
+                    onClick={handleSave}
+                    className="px-4"
+                    style={{ transition: "none" }} // Heq efektin e zmadhojes
+                  >
+                    <MDBIcon fas icon="save" className="me-2" />
+                    Ruaj Ndryshimet
+                  </MDBBtn>
+                </div>
               </div>
 
-              <div className="mb-4">
+              {/* Regjistrimi i fytyrës */}
+              <div className="card-section mb-4">
                 <h5 className="mb-3">Regjistrimi i fytyrës</h5>
                 <div
                   className="border rounded overflow-hidden mb-3"
@@ -1154,17 +620,71 @@ export default function ProfilePage() {
                   </ul>
                 </div>
               </div>
-
-              <div className="text-center">
-                <MDBBtn color="primary" onClick={handleSave} className="px-4">
-                  <MDBIcon fas icon="save" className="me-2" />
-                  Ruaj Ndryshimet
-                </MDBBtn>
-              </div>
             </MDBCardBody>
           </MDBCard>
         </MDBCol>
       </MDBRow>
+      <style>
+        {`
+        .card-section {
+          background: #f8f9fa;
+          border-radius: 16px;
+          box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+          padding: 40px 32px;
+          margin-bottom: 32px;
+        }
+        .profile-grid.profile-grid-single {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 24px;
+          margin-top: 16px;
+        }
+        .profile-item {
+          background: #fff;
+          border-radius: 10px;
+          box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+          padding: 18px 16px;
+          display: flex;
+          align-items: center;
+          gap: 14px;
+          min-height: 90px;
+          position: relative;
+        }
+        .profile-label {
+          display: block;
+          font-size: 15px;
+          color: #6c757d;
+          font-weight: 500;
+          margin-bottom: 2px;
+        }
+        .profile-value {
+          font-size: 17px;
+          color: #222;
+          font-weight: 600;
+          display: block;
+        }
+        .icon-edit {
+          position: absolute;
+          top: 18px;
+          right: 18px;
+        }
+        .icon-edit:hover {
+          color: #0d6efd !important;
+          transform: scale(1.2);
+          transition: all 0.2s;
+        }
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        .scale-button {
+          /* transition: transform 0.2s;  // Hiqe këtë rresht */
+        }
+        .scale-button:active {
+          /* transform: scale(1.1); // Hiqe këtë rresht */
+        }
+        `}
+      </style>
     </MDBContainer>
   );
 }

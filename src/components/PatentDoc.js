@@ -206,16 +206,28 @@
 // };
 
 // export default CertifyIdea;
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Menu from "./HeaderMenu";
 import Form from "react-bootstrap/Form";
 import Switch from "@mui/material/Switch";
+import Cookies from "js-cookie";
 
 const CertifyIdea = () => {
   const [tittle, setTittle] = useState("");
   const [selectedFile, setSelectedFile] = useState(null);
   const [description, setDescription] = useState("");
   const [isPublic, setIsPublic] = useState(false);
+  const [userId, setUserId] = useState(null);
+
+  useEffect(() => {
+    const idFromCookies = Cookies.get("user_id");
+    if (!idFromCookies) {
+      console.error("ID e përdoruesit nuk u gjet në cookies!");
+      return;
+    }
+    setUserId(idFromCookies);
+    console.log("ID e përdoruesit nga cookies:", idFromCookies);
+  }, []);
 
   const handleTittleChange = (event) => {
     setTittle(event.target.value);
@@ -237,28 +249,26 @@ const CertifyIdea = () => {
     event.preventDefault();
 
     if (!tittle) {
-      alert("Please enter a title.");
+      alert("Ju lutem shkruani titullin.");
       return;
     }
 
     if (!selectedFile && !description) {
-      alert("Please upload a file or provide a description.");
+      alert("Ju lutem ngarkoni një dokument ose jepni një përshkrim.");
       return;
     }
 
-    // Convert the isPublic boolean to 0 (private) or 1 (public)
     const isPublicValue = isPublic ? 1 : 0;
 
-    // Process the form data (upload file or submit description)
     const formData = new FormData();
     formData.append("tittle", tittle);
     formData.append("description", description);
-    formData.append("isPublic", isPublicValue); // Send the value 0 or 1
+    formData.append("isPublic", isPublicValue);
     if (selectedFile) {
       formData.append("file", selectedFile);
     }
+    formData.append("userId", userId);
 
-    // Send data to the API
     fetch("http://127.0.0.1:5000/api/certify-idea", {
       method: "POST",
       body: formData,
@@ -272,7 +282,7 @@ const CertifyIdea = () => {
         }
       })
       .catch((error) => {
-        console.error("Error:", error);
+        console.error("Gabim:", error);
       });
   };
 
@@ -284,12 +294,9 @@ const CertifyIdea = () => {
       <div className="layout-container flex h-full grow flex-col">
         <Menu />
         <div style={styles.container}>
-          <h2 style={styles.title}>Certifikoni idene tuaj</h2>
+          <h2 style={styles.title}>Certifikoni idenë tuaj</h2>
           <p style={styles.subtitle}>
-            You can certify your idea by uploading files or writing a
-            description of your idea. This certification will be stored on the
-            blockchain, and you will receive a certificate that you can use to
-            prove that you had this idea at a certain time.
+            Ju mund ta certifikoni idenë tuaj duke ngarkuar dokumente ose duke shkruar një përshkrim të idesë. Certifikimi do të ruhet në blockchain dhe do të merrni një certifikatë që mund ta përdorni për të dëshmuar se keni pasur këtë ide në një kohë të caktuar.
           </p>
 
           {/* File Upload Section */}
@@ -305,7 +312,7 @@ const CertifyIdea = () => {
               <Switch
                 checked={isPublic}
                 onChange={handleSwitchChange}
-                style={{}} // Ensure the Switch component itself has no extra margins
+                style={{}}
               />
               <p style={{ margin: "0 10px" }}>Publike</p>
             </div>
@@ -315,22 +322,21 @@ const CertifyIdea = () => {
               maxLength={500}
               value={tittle}
               onChange={handleTittleChange}
-              placeholder="Enter a tittle of your idea here (max 500 characters)"
+              placeholder="Shkruani titullin e idesë tuaj këtu (maksimumi 500 karaktere)"
               style={{
                 ...styles.textarea,
                 height: "43px",
               }}
             />
-            <h3 style={styles.sectionTitle}>Upload documents</h3>
+            <h3 style={styles.sectionTitle}>Ngarko dokumente</h3>
             <p style={styles.sectionDescription}>
-              You can upload PDFs, images, videos, audio files, and other types
-              of files. The maximum file size is 4GB.
+              Mund të ngarkoni PDF, imazhe, video, audio dhe lloje të tjera dokumentesh. Madhësia maksimale e dokumentit është 4GB.
             </p>
             <div style={styles.fileUpload}>
               <select style={styles.fileType}>
-                <option>Choose a file type</option>
+                <option>Zgjidh llojin e dokumentit</option>
                 <option>PDF</option>
-                <option>Image</option>
+                <option>Imazh</option>
                 <option>Video</option>
                 <option>Audio</option>
               </select>
@@ -344,21 +350,20 @@ const CertifyIdea = () => {
 
           {/* Description Section */}
           <div style={styles.section}>
-            <h3 style={styles.sectionTitle}>Describe your idea</h3>
+            <h3 style={styles.sectionTitle}>Përshkruani idenë tuaj</h3>
             <p style={styles.sectionDescription}>
-              If you don’t have any documents to upload, you can write a
-              description of your idea.
+              Nëse nuk keni dokumente për të ngarkuar, mund të shkruani një përshkrim të idesë tuaj.
             </p>
             <textarea
               value={description}
               onChange={handleDescriptionChange}
-              placeholder="Enter a description of your idea here"
+              placeholder="Shkruani përshkrimin e idesë tuaj këtu"
               style={styles.textarea}
             />
           </div>
 
           <button onClick={handleSubmit} style={styles.submitButton}>
-            Certify Idea
+            Certifiko idenë
           </button>
         </div>
       </div>

@@ -5,25 +5,25 @@ import Loading from "./animation/loading";
 const ImageToTextConverter = () => {
   const [selectedFile, setSelectedFile] = useState(null);
   const [extractedText, setExtractedText] = useState(null);
-  const [loading, setLoading] = useState(false); // New loading state
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
   const handleFileChange = (event) => {
     setSelectedFile(event.target.files[0]);
-    setExtractedText(null); // Reset extracted text when a new file is selected
+    setExtractedText(null);
   };
 
   const handleSubmit = async (event) => {
     event.preventDefault();
     if (!selectedFile) {
-      alert("Please upload an image file.");
+      alert("Ju lutem ngarkoni një fotografi.");
       return;
     }
 
     const formData = new FormData();
     formData.append("file", selectedFile);
 
-    setLoading(true); // Set loading to true when the request starts
+    setLoading(true);
 
     try {
       const response = await fetch("http://localhost:5000/uploadPhoto", {
@@ -32,17 +32,17 @@ const ImageToTextConverter = () => {
       });
 
       if (!response.ok) {
-        throw new Error("Failed to extract text from image.");
+        throw new Error("Dështoi nxjerrja e tekstit nga fotografia.");
       }
 
       const data = await response.json();
-      setExtractedText(data.text.join("\n")); // Display extracted text
-      setError(null); // Clear any previous errors
+      setExtractedText(data.text.join("\n"));
+      setError(null);
     } catch (err) {
       setError(err.message);
-      setExtractedText(null); // Reset extracted text on error
+      setExtractedText(null);
     } finally {
-      setLoading(false); // Set loading to false when the request is complete
+      setLoading(false);
     }
   };
 
@@ -54,9 +54,9 @@ const ImageToTextConverter = () => {
       <div className="layout-container flex h-full grow flex-col">
         <Menu />
         <div style={styles.container}>
-          <h2 style={styles.title}>Convert an image to text</h2>
+          <h2 style={styles.title}>Konverto fotografinë në tekst</h2>
           <p style={styles.subtitle}>
-            Upload an image and we'll extract the text for you
+            Ngarkoni një fotografi dhe ne do të nxjerrim tekstin për ju.
           </p>
 
           <div style={styles.imageUploadSection}>
@@ -67,7 +67,7 @@ const ImageToTextConverter = () => {
                     ? URL.createObjectURL(selectedFile)
                     : "/path/to/default/image.png"
                 }
-                alt="Preview"
+                alt="Paraqitja"
                 style={styles.imagePreview}
               />
               <input
@@ -79,25 +79,25 @@ const ImageToTextConverter = () => {
             </div>
 
             <button onClick={handleSubmit} style={styles.convertButton}>
-              Convert to text
+              Konverto në tekst
             </button>
           </div>
 
-          {loading && ( // Show loading message when the request is in progress
+          {loading && (
             <p style={styles.loadingText}>
-              Ju lutem prisni deri te procesohet kërkesa...
+              Ju lutem prisni derisa të përfundojë procesimi...
               <Loading />
             </p>
           )}
 
           {extractedText && (
             <div style={styles.resultBox}>
-              <h3>Teksti i marrur nga Foto:</h3>
+              <h3>Teksti i nxjerrë nga fotografia:</h3>
               <p>{extractedText}</p>
             </div>
           )}
 
-          {error && <p style={styles.errorText}>Error: {error}</p>}
+          {error && <p style={styles.errorText}>Gabim: {error}</p>}
         </div>
       </div>
     </div>
@@ -173,7 +173,6 @@ const styles = {
     marginTop: "10px",
   },
   loadingText: {
-    // New style for the loading message
     color: "#007bff",
     fontSize: "16px",
     marginTop: "10px",
